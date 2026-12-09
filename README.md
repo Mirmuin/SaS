@@ -11,7 +11,7 @@ Trailer of the mod that inspired [NTM Space](https://youtu.be/Dgh6G62YWBM?si=PZY
 
 ### Pillars of Mods
 
-*   [NTM: Space](https://www.curseforge.com/minecraft/mc-mods/ntm-space)
+*   [NTM: Space by Mirmain](https://github.com/Mirmuin/NTM-Space-Mirmain)
 *   [Immersive Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering)
 *   [MCHeli](url)
 *   [Thermal Foundation](https://www.curseforge.com/minecraft/mc-mods/thermal-foundation)
